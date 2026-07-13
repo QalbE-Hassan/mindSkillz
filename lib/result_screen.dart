@@ -14,7 +14,7 @@ class ResultScreen extends StatelessWidget {
     required this.incorrectAnswers,
     required this.timeTaken,
   });
-
+  
   @override
   Widget build(BuildContext context) {
     return Scaffold(
