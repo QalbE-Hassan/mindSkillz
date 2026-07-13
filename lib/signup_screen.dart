@@ -23,7 +23,6 @@ class SignupScreenState extends State<SignupScreen> {
 
       String name = nameControllerS.text.trim();
       String email = emailControllerS.text.trim();
-      String phone = phoneControllerS.text.trim();
       String password = passwordControllerS.text.trim();
 
       if (name.isEmpty ||
